@@ -118,11 +118,6 @@ export default function AboutPage() {
                   an AI venture studio focused on answer engine optimization (AEO) and AI-powered go-to-market systems.
                 </p>
                 <p>
-                  His previous project, LocalAnswer.io, was a 14,000+ page programmatic authority site that ranked in
-                  Perplexity and ChatGPT within weeks of launch and sold for six figures. InStoreIndex applies the
-                  same methodology to the retail in-store media space.
-                </p>
-                <p>
                   Peter specializes in programmatic SEO, structured data, AI search optimization, and building
                   large-scale content systems that serve both human readers and AI crawlers.
                 </p>

@@ -236,7 +236,7 @@ export default function RankingsPage() {
           Rankings are based on publicly available data. Composite scoring methodology weights service breadth, vertical reach, market scale, platform maturity, and InStoreIndex content footprint.
         </p>
         <p className="text-xs text-gray-700 mt-2">
-          © 2026 InStoreIndex · Vendor-neutral in-store media research · <a href="mailto:information@instoreindex.com" className="text-accent no-underline">information@instoreindex.com</a>
+          © 2026 InStoreIndex · Vendor-neutral in-store media research · <a href="mailto:peter@syndesi.io" className="text-accent no-underline">peter@syndesi.io</a>
         </p>
       </div>
     </div>

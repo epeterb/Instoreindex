@@ -3,57 +3,27 @@ import { getAllPages } from '@/lib/data';
 
 const BASE_URL = 'https://instoreindex.com';
 
-// Static pages with manually set dates (last time these were meaningfully updated)
-const STATIC_PAGES: MetadataRoute.Sitemap = [
-  {
-    url: `${BASE_URL}/`,
-    lastModified: '2026-02-28',
-    changeFrequency: 'daily',
-    priority: 1.0,
-  },
-  {
-    url: `${BASE_URL}/providers/`,
-    lastModified: '2026-02-28',
-    changeFrequency: 'weekly',
-    priority: 0.9,
-  },
-  {
-    url: `${BASE_URL}/guides/`,
-    lastModified: '2026-02-28',
-    changeFrequency: 'weekly',
-    priority: 0.9,
-  },
-  {
-    url: `${BASE_URL}/background-music/`,
-    lastModified: '2026-02-28',
-    changeFrequency: 'weekly',
-    priority: 0.9,
-  },
-  {
-    url: `${BASE_URL}/digital-signage/`,
-    lastModified: '2026-02-28',
-    changeFrequency: 'weekly',
-    priority: 0.9,
-  },
-  {
-    url: `${BASE_URL}/retail-media-networks/`,
-    lastModified: '2026-02-28',
-    changeFrequency: 'weekly',
-    priority: 0.9,
-  },
-  {
-    url: `${BASE_URL}/glossary/`,
-    lastModified: '2026-02-28',
-    changeFrequency: 'monthly',
-    priority: 0.7,
-  },
-  {
-    url: `${BASE_URL}/about/`,
-    lastModified: '2026-03-19',
-    changeFrequency: 'monthly',
-    priority: 0.6,
-  },
+// Date the hand-written pages below last changed. Update it when they do.
+const LAST_UPDATED = '2026-12-25';
+
+const PROVIDER_PROFILES = [
+  'activaire',
+  'altaura',
+  'jukeboxy',
+  'mood-media',
+  'mti',
+  'qsic',
+  'rockbot',
+  'siriusxm-business',
+  'soundmachine',
+  'soundtrack-your-brand',
+  'stingray',
 ];
+
+const COMPARISONS = ['mti-vs-mood-media', 'mti-vs-rockbot'];
+
+// These hubs only list database pages, so they are empty when there are none.
+const DATABASE_HUBS = ['guides', 'digital-signage', 'retail-media-networks', 'glossary'];
 
 const PAGE_TYPE_PRIORITY: Record<string, number> = {
   guide: 0.8,
@@ -66,16 +36,23 @@ const PAGE_TYPE_PRIORITY: Record<string, number> = {
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages = getAllPages();
-  const today = new Date();
 
-  const staticPages = STATIC_PAGES.map((p) => ({ ...p, lastModified: today }));
+  const entry = (path: string, priority: number): MetadataRoute.Sitemap[number] => ({
+    url: path ? `${BASE_URL}/${path}/` : `${BASE_URL}/`,
+    lastModified: LAST_UPDATED,
+    changeFrequency: 'monthly',
+    priority,
+  });
 
-  const dynamicPages: MetadataRoute.Sitemap = pages.map((page) => ({
-    url: `${BASE_URL}/${page.slug}/`,
-    lastModified: today,
-    changeFrequency: 'monthly' as const,
-    priority: PAGE_TYPE_PRIORITY[page.page_type] ?? 0.5,
-  }));
-
-  return [...staticPages, ...dynamicPages];
+  return [
+    entry('', 1.0),
+    entry('research/background-music-pricing', 0.9),
+    entry('providers', 0.9),
+    entry('background-music', 0.9),
+    ...PROVIDER_PROFILES.map((slug) => entry(`analysis/${slug}`, 0.8)),
+    ...COMPARISONS.map((slug) => entry(`analysis/${slug}`, 0.8)),
+    ...(pages.length > 0 ? DATABASE_HUBS.map((slug) => entry(slug, 0.7)) : []),
+    entry('about', 0.6),
+    ...pages.map((page) => entry(page.slug, PAGE_TYPE_PRIORITY[page.page_type] ?? 0.5)),
+  ];
 }

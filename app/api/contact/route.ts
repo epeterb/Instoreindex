@@ -22,9 +22,9 @@ export async function POST(request: Request) {
 
     const resend = new Resend(process.env.RESEND_API_KEY);
 
-    await resend.emails.send({
+    const { error } = await resend.emails.send({
       from: "InStoreIndex <onboarding@resend.dev>",
-      to: "information@instoreindex.com",
+      to: "peter@syndesi.io",
       subject: `New inquiry from ${name} (${company})`,
       replyTo: email,
       text: [
@@ -39,6 +39,15 @@ export async function POST(request: Request) {
         .filter(Boolean)
         .join("\n"),
     });
+
+    // Resend returns errors instead of throwing, so check for them here.
+    if (error) {
+      console.error("Contact form send failed:", error.name, error.message);
+      return NextResponse.json(
+        { error: "Failed to send message. Please try again later." },
+        { status: 502 }
+      );
+    }
 
     return NextResponse.json({ success: true });
   } catch {
