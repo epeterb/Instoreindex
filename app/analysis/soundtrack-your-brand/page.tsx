@@ -3,7 +3,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Soundtrack Your Brand Review — In-Store Music Provider Profile | InStoreIndex",
   description:
-    "Independent profile of Soundtrack Your Brand: Stockholm-based Spotify-backed commercial music platform serving 150,000+ businesses across 74 countries with a 100M+ track licensed catalog.",
+    "Profile of Soundtrack Your Brand: Stockholm-based Spotify-backed commercial music platform serving 150,000+ businesses across 74 countries with a 100M+ track licensed catalog.",
   robots: { index: true, follow: true },
   alternates: {
     canonical: "https://instoreindex.com/analysis/soundtrack-your-brand/",
@@ -180,7 +180,7 @@ export default function SoundtrackYourBrandProfilePage() {
 
         <footer className="mt-12 pt-8 border-t border-navy-700 text-sm text-gray-400">
           <p>
-            InStoreIndex is an independent buyer&apos;s guide.{" "}
+            InStoreIndex is a buyer&apos;s guide to in-store media.{" "}
             <a href="/about/" className="underline">
               About our methodology.
             </a>

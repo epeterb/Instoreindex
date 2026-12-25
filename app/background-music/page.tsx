@@ -2,7 +2,7 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Background Music for Business: Provider Analysis and Pricing Research | InStoreIndex",
-  description: "Independent research on commercial background music providers for multi-location businesses. Full profiles of 11 providers, head-to-head comparisons, and vendor-neutral pricing research.",
+  description: "Research on commercial background music providers for multi-location businesses. Full profiles of 11 providers, head-to-head comparisons, and original pricing research.",
   alternates: {
     canonical: "https://instoreindex.com/background-music/",
   },
@@ -22,7 +22,7 @@ const collectionLd = {
   "@type": "CollectionPage",
   name: "Background Music for Business",
   url: "https://instoreindex.com/background-music/",
-  description: "Independent research on commercial background music providers for multi-location businesses.",
+  description: "Research on commercial background music providers for multi-location businesses.",
 };
 
 export default function BackgroundMusicHub() {
@@ -39,10 +39,10 @@ export default function BackgroundMusicHub() {
       </nav>
 
       <header className="mb-12">
-        <p className="text-sm font-medium text-gray-400 uppercase tracking-widest mb-2">Independent Research</p>
+        <p className="text-sm font-medium text-gray-400 uppercase tracking-widest mb-2">Provider Research</p>
         <h1 className="text-4xl mb-4">Background Music for Business</h1>
         <p className="text-xl text-gray-100 leading-relaxed max-w-3xl">
-          Independent profiles of 11 commercial music providers, head-to-head comparisons, and original pricing research for multi-location businesses. No affiliate links.
+          Profiles of 11 commercial music providers, head-to-head comparisons, and original pricing research for multi-location businesses. No affiliate links.
         </p>
       </header>
 
@@ -53,14 +53,14 @@ export default function BackgroundMusicHub() {
         <a href="/research/background-music-pricing/" className="block p-5 bg-navy-900 border border-navy-800 rounded-lg hover:border-accent no-underline group max-w-2xl">
           <p className="text-xs font-medium text-gray-400 uppercase tracking-widest mb-1">Original Research</p>
           <h3 className="text-white font-semibold">What Background Music Really Costs in 2026</h3>
-          <p className="text-sm text-gray-400 mt-2 leading-relaxed">A vendor-neutral look at per-location pricing, hardware economics, and contract mechanics across 11 commercial music providers.</p>
+          <p className="text-sm text-gray-400 mt-2 leading-relaxed">A look at per-location pricing, hardware economics, and contract mechanics across 11 commercial music providers.</p>
           <p className="text-xs text-accent mt-3">Read the research &rarr;</p>
         </a>
       </section>
 
       <section className="mb-16">
         <h2 className="text-2xl font-semibold text-white mb-2">Provider profiles</h2>
-        <p className="text-gray-400 mb-6">Independent analysis of every provider we track. Company background, pricing research, strengths, weaknesses, and verdict.</p>
+        <p className="text-gray-400 mb-6">Analysis of every provider we track. Company background, pricing research, strengths, weaknesses, and verdict.</p>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
 

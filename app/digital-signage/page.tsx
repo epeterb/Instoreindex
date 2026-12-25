@@ -52,7 +52,7 @@ export default function DigitalSignagePage() {
           <span className="text-gray-400">Digital Signage</span>
         </nav>
         <h1 className="text-3xl font-bold text-white mb-2">Digital Signage for Business</h1>
-      <p className="text-gray-400 mb-10">{pages.length} pages of independent research on digital signage solutions.</p>
+      <p className="text-gray-400 mb-10">{pages.length} pages of research on digital signage solutions.</p>
 
       {guides.length > 0 && (
         <section className="mb-12">

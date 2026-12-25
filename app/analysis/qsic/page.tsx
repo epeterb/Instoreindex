@@ -3,7 +3,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "QSIC Review — In-Store Music Provider Profile | InStoreIndex",
   description:
-    "Independent profile of QSIC: retail media infrastructure using in-store audio as the delivery channel. Powers 7-Eleven Gulp Radio with $50M+ in funding and clients including McDonald's and Coles Express.",
+    "Profile of QSIC: retail media infrastructure using in-store audio as the delivery channel. Powers 7-Eleven Gulp Radio with $50M+ in funding and clients including McDonald's and Coles Express.",
   robots: { index: true, follow: true },
   alternates: {
     canonical: "https://instoreindex.com/analysis/qsic/",
@@ -197,7 +197,7 @@ export default function QsicProfilePage() {
 
         <footer className="mt-12 pt-8 border-t border-navy-700 text-sm text-gray-400">
           <p>
-            InStoreIndex is an independent buyer&apos;s guide.{" "}
+            InStoreIndex is a buyer&apos;s guide to in-store media.{" "}
             <a href="/about/" className="underline">
               About our methodology.
             </a>

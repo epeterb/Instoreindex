@@ -3,7 +3,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "MTI Digital Review — In-Store Music & Media Provider Profile | InStoreIndex",
   description:
-    "Independent profile of MTI Digital: background music, digital signage, and in-store advertising for retail chains. Pricing, clients, strengths, and verdict.",
+    "Profile of MTI Digital: background music, digital signage, and in-store advertising for retail chains. Pricing, clients, strengths, and verdict.",
   robots: { index: true, follow: true },
   alternates: {
     canonical: "https://instoreindex.com/analysis/mti/",
@@ -227,7 +227,7 @@ export default function MTIProfilePage() {
 
         <footer className="mt-12 pt-8 border-t border-navy-700 text-sm text-gray-400">
           <p>
-            InStoreIndex is an independent buyer&apos;s guide.{" "}
+            InStoreIndex is a buyer&apos;s guide to in-store media.{" "}
             <a href="/about/" className="underline">
               About our methodology.
             </a>

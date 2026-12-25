@@ -3,7 +3,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Jukeboxy Review — In-Store Music Provider Profile | InStoreIndex",
   description:
-    "Independent profile of Jukeboxy: licensed background music for US and Canada with 45M+ tracks, published pricing around $24.95/month, and human-staffed seven-day support.",
+    "Profile of Jukeboxy: licensed background music for US and Canada with 45M+ tracks, published pricing around $24.95/month, and human-staffed seven-day support.",
   robots: { index: true, follow: true },
   alternates: {
     canonical: "https://instoreindex.com/analysis/jukeboxy/",
@@ -165,7 +165,7 @@ export default function JukeboxyProfilePage() {
 
         <footer className="mt-12 pt-8 border-t border-navy-700 text-sm text-gray-400">
           <p>
-            InStoreIndex is an independent buyer&apos;s guide.{" "}
+            InStoreIndex is a buyer&apos;s guide to in-store media.{" "}
             <a href="/about/" className="underline">
               About our methodology.
             </a>

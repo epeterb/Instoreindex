@@ -53,7 +53,7 @@ export default function RMNPage() {
           <span className="text-gray-400">Retail Media Networks</span>
         </nav>
         <h1 className="text-3xl font-bold text-white mb-2">Retail Media Networks</h1>
-      <p className="text-gray-400 mb-10">{pages.length} pages of independent research on in-store retail media networks.</p>
+      <p className="text-gray-400 mb-10">{pages.length} pages of research on in-store retail media networks.</p>
 
       {guides.length > 0 && (
         <section className="mb-12">

@@ -1,8 +1,8 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "In-Store Media Providers — Independent Reviews | InStoreIndex",
-  description: "Independent research on 11 providers across background music, digital signage, and retail media networks. Full profiles, head-to-head comparisons, and market pricing research.",
+  title: "In-Store Media Providers — Provider Reviews",
+  description: "Research on 11 providers across background music, digital signage, and retail media networks. Full profiles, head-to-head comparisons, and market pricing research.",
   alternates: { canonical: "https://instoreindex.com/providers/" },
 };
 
@@ -11,7 +11,7 @@ const jsonLd = {
   "@type": "CollectionPage",
   name: "In-Store Media Providers",
   url: "https://instoreindex.com/providers/",
-  description: "Independent research on 11 providers across background music, digital signage, and retail media networks.",
+  description: "Research on 11 providers across background music, digital signage, and retail media networks.",
 };
 
 const breadcrumbLd = {
@@ -45,11 +45,11 @@ export default function ProvidersPage() {
 
         <header className="mb-12">
           <p className="text-sm font-medium text-gray-400 uppercase tracking-widest mb-2">
-            Independent Research
+            Provider Research
           </p>
           <h1 className="text-4xl mb-4">In-Store Media Providers</h1>
           <p className="text-xl text-gray-100 leading-relaxed max-w-3xl">
-            Independent profiles of 11 providers across background music,
+            Profiles of 11 providers across background music,
             digital signage, and retail media networks. No
             affiliate links. No pay-to-play rankings.
           </p>
@@ -57,7 +57,7 @@ export default function ProvidersPage() {
 
         <section className="mb-16">
           <h2 className="text-2xl font-semibold text-white mb-2">Provider Reviews</h2>
-          <p className="text-gray-400 mb-6">Full independent profiles of every provider we track. Company background, pricing research, strengths, weaknesses, and verdict.</p>
+          <p className="text-gray-400 mb-6">Full profiles of every provider we track. Company background, pricing research, strengths, weaknesses, and verdict.</p>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
 
@@ -158,7 +158,7 @@ export default function ProvidersPage() {
           <a href="/research/background-music-pricing/" className="block p-5 bg-navy-900 border border-navy-800 rounded-lg hover:border-accent no-underline group max-w-2xl">
             <p className="text-xs font-medium text-gray-400 uppercase tracking-widest mb-1">Original Research</p>
             <h3 className="text-white font-semibold">What Background Music Really Costs in 2026</h3>
-            <p className="text-sm text-gray-400 mt-2 leading-relaxed">A vendor-neutral look at per-location pricing, hardware economics, and contract mechanics across 11 commercial music providers.</p>
+            <p className="text-sm text-gray-400 mt-2 leading-relaxed">A look at per-location pricing, hardware economics, and contract mechanics across 11 commercial music providers.</p>
             <p className="text-xs text-accent mt-3">Read the research →</p>
           </a>
         </section>

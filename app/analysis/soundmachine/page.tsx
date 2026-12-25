@@ -3,7 +3,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "SoundMachine Review — In-Store Music Provider Profile | InStoreIndex",
   description:
-    "Independent profile of SoundMachine: commercial music platform with a 61M+ track licensed catalog, scheduling precision, and no-hardware deployment across US, Canada, and Japan. Pricing from $26.95/month.",
+    "Profile of SoundMachine: commercial music platform with a 61M+ track licensed catalog, scheduling precision, and no-hardware deployment across US, Canada, and Japan. Pricing from $26.95/month.",
   robots: { index: true, follow: true },
   alternates: {
     canonical: "https://instoreindex.com/analysis/soundmachine/",
@@ -160,7 +160,7 @@ export default function SoundMachineProfilePage() {
 
         <footer className="mt-12 pt-8 border-t border-navy-700 text-sm text-gray-400">
           <p>
-            InStoreIndex is an independent buyer&apos;s guide.{" "}
+            InStoreIndex is a buyer&apos;s guide to in-store media.{" "}
             <a href="/about/" className="underline">
               About our methodology.
             </a>

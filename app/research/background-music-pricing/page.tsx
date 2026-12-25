@@ -3,7 +3,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "What Background Music Really Costs in 2026: Pricing Research Across 11 Providers | InStoreIndex",
   description:
-    "Independent pricing research on background music for multi-location businesses. Real per-location monthly ranges, hardware economics, contract-term effects, and where the hidden costs live. Covers MTI Digital, Mood Media, Rockbot, QSIC, Stingray, Soundtrack Your Brand, SiriusXM Business, Activaire, Altaura, Jukeboxy, and SoundMachine.",
+    "Original pricing research on background music for multi-location businesses. Real per-location monthly ranges, hardware economics, contract-term effects, and where the hidden costs live. Covers MTI Digital, Mood Media, Rockbot, QSIC, Stingray, Soundtrack Your Brand, SiriusXM Business, Activaire, Altaura, Jukeboxy, and SoundMachine.",
   robots: { index: true, follow: true },
   alternates: {
     canonical: "https://instoreindex.com/research/background-music-pricing/",
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "What Background Music Really Costs in 2026: Pricing Research Across 11 Providers",
     description:
-      "Independent pricing research on background music for multi-location businesses. Real per-location monthly ranges, hardware economics, and hidden costs.",
+      "Original pricing research on background music for multi-location businesses. Real per-location monthly ranges, hardware economics, and hidden costs.",
     url: "https://instoreindex.com/research/background-music-pricing/",
     siteName: "InStoreIndex",
     type: "article",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "What Background Music Really Costs in 2026",
-    description: "Independent pricing research across 11 commercial music providers.",
+    description: "Original pricing research across 11 commercial music providers.",
   },
 };
 
@@ -29,7 +29,7 @@ const jsonLd = {
   "@type": "Article",
   headline: "What Background Music Really Costs in 2026: Pricing Research Across 11 Providers",
   description:
-    "Independent pricing research on background music for multi-location businesses. Real per-location monthly ranges, hardware economics, contract-term effects, and where the hidden costs live.",
+    "Original pricing research on background music for multi-location businesses. Real per-location monthly ranges, hardware economics, contract-term effects, and where the hidden costs live.",
   datePublished: "2026-04-19",
   dateModified: "2026-04-19",
   author: {
@@ -69,7 +69,7 @@ const jsonLd = {
             What Background Music Really Costs in 2026
           </h1>
           <p className="text-xl text-gray-100 leading-relaxed italic">
-            A vendor-neutral look at per-location pricing, hardware economics,
+            A look at per-location pricing, hardware economics,
             and the contract mechanics that decide what you actually pay —
             across 11 commercial music providers serving multi-location
             businesses.

@@ -3,7 +3,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Rockbot Review — In-Store Music & Digital Signage Provider Profile | InStoreIndex",
   description:
-    "Independent profile of Rockbot: licensed music, digital signage, and TV for multi-location businesses. Google-backed platform with enterprise dashboard at self-serve pricing.",
+    "Profile of Rockbot: licensed music, digital signage, and TV for multi-location businesses. Google-backed platform with enterprise dashboard at self-serve pricing.",
   robots: { index: true, follow: true },
   alternates: { canonical: "https://instoreindex.com/analysis/rockbot/" },
   openGraph: {
@@ -164,7 +164,7 @@ export default function RockbotProfilePage() {
 
         <footer className="mt-12 pt-8 border-t border-navy-700 text-sm text-gray-400">
           <p>
-            InStoreIndex is an independent buyer&apos;s guide.{" "}
+            InStoreIndex is a buyer&apos;s guide to in-store media.{" "}
             <a href="/about/" className="underline">
               About our methodology.
             </a>

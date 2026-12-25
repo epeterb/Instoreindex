@@ -3,7 +3,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "SiriusXM Business Suite Review — In-Store Music Provider Profile | InStoreIndex",
   description:
-    "Independent profile of the SiriusXM Business Suite: Pandora CloudCover, Pandora for Business, and SiriusXM for Business. Published pricing from $16.95/month, clients including Dunkin' and Amazon One Medical.",
+    "Profile of the SiriusXM Business Suite: Pandora CloudCover, Pandora for Business, and SiriusXM for Business. Published pricing from $16.95/month, clients including Dunkin' and Amazon One Medical.",
   robots: { index: true, follow: true },
   alternates: {
     canonical: "https://instoreindex.com/analysis/siriusxm-business/",
@@ -182,7 +182,7 @@ export default function SiriusXmBusinessProfilePage() {
 
         <footer className="mt-12 pt-8 border-t border-navy-700 text-sm text-gray-400">
           <p>
-            InStoreIndex is an independent buyer&apos;s guide.{" "}
+            InStoreIndex is a buyer&apos;s guide to in-store media.{" "}
             <a href="/about/" className="underline">
               About our methodology.
             </a>

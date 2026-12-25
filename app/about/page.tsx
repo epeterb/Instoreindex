@@ -1,22 +1,20 @@
 import { Metadata } from 'next';
-import { getAllPages, getAllProviders } from '@/lib/data';
+import { PROVIDER_PROFILES } from '@/lib/profiles';
 
 export const metadata: Metadata = {
   title: 'About InStoreIndex',
-  description: 'InStoreIndex is a vendor-neutral, ad-free buyer\'s guide for in-store media. Built by Peter Belanger to help businesses compare background music, digital signage, and retail media network providers independently.',
+  description: 'InStoreIndex is an ad-free buyer\'s guide for in-store media. Built by Peter Belanger to help businesses compare background music, digital signage, and retail media network providers.',
   alternates: { canonical: 'https://instoreindex.com/about/' },
 };
 
 export default function AboutPage() {
-  const providers = getAllProviders();
-  const pages = getAllPages();
 
   const organizationSchema = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'InStoreIndex',
     url: 'https://instoreindex.com',
-    description: 'Vendor-neutral buyer\'s guide for in-store media including background music, digital signage, and retail media networks',
+    description: 'Buyer\'s guide for in-store media including background music, digital signage, and retail media networks',
     founder: {
       '@type': 'Person',
       name: 'Peter Belanger',
@@ -65,7 +63,7 @@ export default function AboutPage() {
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12">
         <h1 className="text-3xl font-bold text-white mb-2">About InStoreIndex</h1>
-        <p className="text-gray-400 mb-10">Independent, vendor-neutral research for in-store media buyers.</p>
+        <p className="text-gray-400 mb-10">Research for in-store media buyers.</p>
 
         {/* What is InStoreIndex */}
         <section className="mb-12">
@@ -73,7 +71,7 @@ export default function AboutPage() {
             <h2 className="text-xl font-bold text-white mb-4">What Is InStoreIndex?</h2>
             <div className="space-y-4 text-gray-400 leading-relaxed">
               <p>
-                InStoreIndex is a vendor-neutral, ad-free buyer&apos;s guide for in-store media. We cover background music for business,
+                InStoreIndex is an ad-free buyer&apos;s guide for in-store media. We cover background music for business,
                 digital signage, retail media networks, scent marketing, and everything in between.
               </p>
               <p>
@@ -82,18 +80,14 @@ export default function AboutPage() {
               </p>
               <p>
                 InStoreIndex takes no advertising, no affiliate fees, and no payments from providers for placement. Every review,
-                comparison, and recommendation is based on independent research.
+                comparison, and recommendation is based on our own research.
               </p>
             </div>
 
-            <div className="grid grid-cols-3 gap-4 mt-8">
+            <div className="grid grid-cols-2 gap-4 mt-8">
               <div className="p-4 bg-navy-900 border border-navy-800 rounded-lg text-center">
-                <div className="text-2xl font-bold text-white">{providers.length}</div>
+                <div className="text-2xl font-bold text-white">{PROVIDER_PROFILES.length}</div>
                 <div className="text-sm text-gray-500 mt-1">Providers Reviewed</div>
-              </div>
-              <div className="p-4 bg-navy-900 border border-navy-800 rounded-lg text-center">
-                <div className="text-2xl font-bold text-white">{pages.length.toLocaleString()}+</div>
-                <div className="text-sm text-gray-500 mt-1">Research Pages</div>
               </div>
               <div className="p-4 bg-navy-900 border border-navy-800 rounded-lg text-center">
                 <div className="text-2xl font-bold text-white">0</div>
@@ -132,7 +126,7 @@ export default function AboutPage() {
             <h2 className="text-xl font-bold text-white mb-4">How We Evaluate Providers</h2>
             <div className="space-y-4 text-gray-400 leading-relaxed mb-8">
               <p>
-                Every provider on InStoreIndex is evaluated using the same independent methodology. No provider can pay for
+                Every provider on InStoreIndex is evaluated using the same methodology. No provider can pay for
                 a better rating, higher placement, or favorable comparison. Here is how it works:
               </p>
             </div>

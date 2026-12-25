@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     default: 'InStoreIndex — The In-Store Media Buyer\'s Guide',
     template: '%s | InStoreIndex',
   },
-  description: 'Compare background music providers, digital signage platforms, and retail media networks. Vendor-neutral reviews, pricing, and recommendations for in-store media.',
+  description: 'Compare background music providers, digital signage platforms, and retail media networks. Reviews, pricing, and recommendations for in-store media.',
   applicationName: 'InStoreIndex',
   authors: [{ name: 'Peter Belanger', url: 'https://instoreindex.com' }],
   generator: 'Next.js',
@@ -95,45 +95,25 @@ export default function RootLayout({
         <footer className="border-t border-navy-800 bg-navy-950 mt-16">
           <LeadForm />
           <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-8">
+            <div className="grid grid-cols-2 gap-8 mb-8 max-w-xl">
               <div>
-                <h4 className="text-sm font-semibold text-white mb-3">Background Music</h4>
+                <h4 className="text-sm font-semibold text-white mb-3">Research</h4>
                 <ul className="space-y-2 text-sm">
-                  <li><a href="/complete-guide-background-music-for-business/" className="text-gray-500 hover:text-gray-300 no-underline">Complete Guide</a></li>
-                  <li><a href="/top-background-music-providers-2026/" className="text-gray-500 hover:text-gray-300 no-underline">Top Providers 2026</a></li>
-                  <li><a href="/how-much-does-background-music-for-business-cost/" className="text-gray-500 hover:text-gray-300 no-underline">Pricing Guide</a></li>
-                  <li><a href="/do-i-need-music-license-for-business/" className="text-gray-500 hover:text-gray-300 no-underline">Music Licensing</a></li>
-                </ul>
-              </div>
-              <div>
-                <h4 className="text-sm font-semibold text-white mb-3">Digital Signage</h4>
-                <ul className="space-y-2 text-sm">
-                  <li><a href="/complete-guide-digital-signage-retail/" className="text-gray-500 hover:text-gray-300 no-underline">Complete Guide</a></li>
-                  <li><a href="/top-digital-signage-companies-retail/" className="text-gray-500 hover:text-gray-300 no-underline">Top Providers 2026</a></li>
-                  <li><a href="/how-much-does-digital-signage-cost-per-screen/" className="text-gray-500 hover:text-gray-300 no-underline">Cost Per Screen</a></li>
-                </ul>
-              </div>
-              <div>
-                <h4 className="text-sm font-semibold text-white mb-3">Retail Media</h4>
-                <ul className="space-y-2 text-sm">
-                  <li><a href="/complete-guide-retail-media-networks-in-store/" className="text-gray-500 hover:text-gray-300 no-underline">Complete Guide</a></li>
-                  <li><a href="/what-is-a-retail-media-network/" className="text-gray-500 hover:text-gray-300 no-underline">What is an RMN?</a></li>
-                  <li><a href="/how-do-retail-media-networks-make-money/" className="text-gray-500 hover:text-gray-300 no-underline">How RMNs Make Money</a></li>
+                  <li><a href="/background-music/" className="text-gray-500 hover:text-gray-300 no-underline">Background Music</a></li>
+                  <li><a href="/research/background-music-pricing/" className="text-gray-500 hover:text-gray-300 no-underline">Pricing Study</a></li>
                 </ul>
               </div>
               <div>
                 <h4 className="text-sm font-semibold text-white mb-3">Resources</h4>
                 <ul className="space-y-2 text-sm">
                   <li><a href="/providers/" className="text-gray-500 hover:text-gray-300 no-underline">All Providers</a></li>
-                  <li><a href="/guides/" className="text-gray-500 hover:text-gray-300 no-underline">Buyer Guides</a></li>
-                  <li><a href="/glossary/" className="text-gray-500 hover:text-gray-300 no-underline">Glossary</a></li>
                   <li><a href="/about/" className="text-gray-500 hover:text-gray-300 no-underline">About</a></li>
                 </ul>
               </div>
             </div>
             <div className="border-t border-navy-800 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
               <p className="text-sm text-gray-600">
-                © 2026 InStoreIndex. Independent, vendor-neutral in-store media research.
+                © 2026 InStoreIndex. In-store media research.
               </p>
             </div>
           </div>

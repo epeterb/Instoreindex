@@ -3,7 +3,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Mood Media Review — In-Store Music & Media Provider Profile | InStoreIndex",
   description:
-    "Independent profile of Mood Media: background music, digital signage, and scent marketing for enterprise retail chains. Scale, ownership, service record, and verdict.",
+    "Profile of Mood Media: background music, digital signage, and scent marketing for enterprise retail chains. Scale, ownership, service record, and verdict.",
   robots: { index: true, follow: true },
   alternates: { canonical: "https://instoreindex.com/analysis/mood-media/" },
   openGraph: {
@@ -200,7 +200,7 @@ export default function MoodMediaProfilePage() {
 
         <footer className="mt-12 pt-8 border-t border-navy-700 text-sm text-gray-400">
           <p>
-            InStoreIndex is an independent buyer&apos;s guide.{" "}
+            InStoreIndex is a buyer&apos;s guide to in-store media.{" "}
             <a href="/about/" className="underline">
               About our methodology.
             </a>
