@@ -23,7 +23,7 @@ export async function POST(request: Request) {
     const resend = new Resend(process.env.RESEND_API_KEY);
 
     const { error } = await resend.emails.send({
-      from: "InStoreIndex <onboarding@resend.dev>",
+      from: "InStoreIndex <forms@steep.news>",
       to: "peter@syndesi.io",
       subject: `New inquiry from ${name} (${company})`,
       replyTo: email,
