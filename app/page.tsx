@@ -47,7 +47,7 @@ export default function HomePage() {
           </h1>
           <p className="text-lg text-gray-400 max-w-2xl mx-auto mb-10">
             Real pricing. Real tradeoffs. Real opinions on which providers fit which buyers.
-            No ads, no affiliate links, no vendor influence.
+            No ads. No affiliate links.
           </p>
           <div className="flex flex-wrap gap-3 justify-center">
             <a href="/providers/" className="px-6 py-3 bg-accent hover:bg-accent-dark text-white font-medium rounded-lg transition-colors no-underline">

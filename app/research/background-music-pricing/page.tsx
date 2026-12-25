@@ -356,9 +356,7 @@ const jsonLd = {
             procurement discussions, the market pricing knowledge of
             InStoreIndex&apos;s editorial team (with background operating
             in adjacent sectors), and direct observation of pricing
-            patterns across the providers we profile. We do not accept
-            payment, consideration, or advertising placement from the
-            providers we cover.
+            patterns across the providers we profile.
           </p>
 
         </div>

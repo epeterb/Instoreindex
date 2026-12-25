@@ -135,9 +135,6 @@ export default function RootLayout({
               <p className="text-sm text-gray-600">
                 © 2026 InStoreIndex. Independent, vendor-neutral in-store media research.
               </p>
-              <p className="text-xs text-gray-700">
-                InStoreIndex is not affiliated with any provider listed on this site.
-              </p>
             </div>
           </div>
         </footer>

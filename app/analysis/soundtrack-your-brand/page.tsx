@@ -180,9 +180,7 @@ export default function SoundtrackYourBrandProfilePage() {
 
         <footer className="mt-12 pt-8 border-t border-navy-700 text-sm text-gray-400">
           <p>
-            InStoreIndex is an independent buyer&apos;s guide. We are not
-            affiliated with Soundtrack Your Brand and do not receive
-            compensation for provider profiles.{" "}
+            InStoreIndex is an independent buyer&apos;s guide.{" "}
             <a href="/about/" className="underline">
               About our methodology.
             </a>

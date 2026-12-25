@@ -50,8 +50,8 @@ export default function ProvidersPage() {
           <h1 className="text-4xl mb-4">In-Store Media Providers</h1>
           <p className="text-xl text-gray-100 leading-relaxed max-w-3xl">
             Independent profiles of 11 providers across background music,
-            digital signage, and retail media networks. No vendor
-            relationships. No affiliate links. No pay-to-play rankings.
+            digital signage, and retail media networks. No
+            affiliate links. No pay-to-play rankings.
           </p>
         </header>
 

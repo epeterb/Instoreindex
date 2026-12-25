@@ -42,7 +42,7 @@ export default function BackgroundMusicHub() {
         <p className="text-sm font-medium text-gray-400 uppercase tracking-widest mb-2">Independent Research</p>
         <h1 className="text-4xl mb-4">Background Music for Business</h1>
         <p className="text-xl text-gray-100 leading-relaxed max-w-3xl">
-          Independent profiles of 11 commercial music providers, head-to-head comparisons, and original pricing research for multi-location businesses. No vendor relationships. No affiliate links.
+          Independent profiles of 11 commercial music providers, head-to-head comparisons, and original pricing research for multi-location businesses. No affiliate links.
         </p>
       </header>
 
